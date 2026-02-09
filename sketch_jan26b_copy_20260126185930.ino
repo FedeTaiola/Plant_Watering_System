@@ -1,8 +1,7 @@
-/*************************************************************
+/*********************
  * PROGETTO: SMART VASE - AUTO-IRRIGATORE IoT (SED)
- * VERSIONE: 15.1 - LAYOUT FINALE OTTIMIZZATO
- * DESCRIZIONE: Intro centrate, Monitor con icone spaziate correttamente
- *************************************************************/
+ * BY: SARTI MATTEO, TAIOLA FEDERICO, VENTURELLI DAVIDE
+ *********************/
 
 #define BLYNK_TEMPLATE_ID "TMPL4m5RJ4xr-"
 #define BLYNK_TEMPLATE_NAME "IrrigatoreUni"
